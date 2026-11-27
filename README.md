@@ -28,7 +28,7 @@ maturity: validated
 owner: ai-coe
 models: [claude-haiku-5-5]
 data_classification: confidential
-source: {repository: https://github.com/kinhdx/llm-service-starter, path: prompts/triage.md, version: 2b0e8f7}
+source: {repository: https://github.com/kinhdx/llm-service-starter, path: prompts/triage.md, version: a0df0ba}
 evaluation:
   dataset_size: 40
   synthetic: true
